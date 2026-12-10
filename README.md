@@ -21,7 +21,7 @@ I turn product ideas into scalable, user-focused digital products, from strategy
 - 💼 **Product Manager at [ShareViral](https://amirfaysal.com/case-studies/shareviral)**: owning the roadmap end to end, from user research and prioritization to launch and iteration.
 - 🛠️ A product manager who still ships: I write production code across the full stack, so strategy and delivery stay in one head.
 - 🤖 Building LLM-powered and agentic product features, where the model is a means to a user outcome, not the feature itself.
-- 🏆 Hackathon and project showcase champion.
+- 🏆 Two-time champion: EWU Robofest 2024 Hackathon and NWU CSE Fest 2023 Project Showcase.
 - 📫 Reach me through [amirfaysal.com](https://amirfaysal.com/hire-me) or [LinkedIn](https://www.linkedin.com/in/amir-faysal0471/).
 
 ## 📂 Featured case studies
@@ -84,14 +84,48 @@ I turn product ideas into scalable, user-focused digital products, from strategy
 
 ## 💼 Experience
 
-- **Product Manager**, ShareViral · *May 2026 — Present*
-- **Product Manager**, Programming Hero (EduLavo) · *Aug 2025 — May 2026*
-- **Full Stack Web Developer → Product Manager**, Genzam IT, Italy · *Aug 2024 — July 2025*
-- **Full Stack Web Developer**, Studio Alterity · *May 2024 — Aug 2024*
-- **Full Stack Web Developer**, EU Support, Poland · *Sep 2023 — April 2024*
-- **Founder & CEO**, Thinkystorm · *Jan 2023 — July 2023*
+### Product Manager · [ShareViral](https://amirfaysal.com/case-studies/shareviral)
+*May 2026 — Present · Full Time · Remote · San Jose, CA, USA*
+- Define and execute the product strategy and roadmap for a performance-based creator advertising platform serving 500+ creators and brands.
+- Own the end-to-end product lifecycle across 1 web and 2 mobile applications (creator and brand), from market research and user stories to sprint planning, prioritization and delivery.
+- Lead a 50+ member engineering, design and marketing team to ship AI-driven features, turning business needs into clear PRDs, wireframes and acceptance criteria.
 
-Full history: [amirfaysal.com/about](https://amirfaysal.com/about)
+### Product Manager · [Programming Hero](https://amirfaysal.com/case-studies/programming-hero)
+*Aug 2025 — Apr 2026 · Full Time · Hybrid · Dhaka, Bangladesh*
+- Led product strategy and planning for EdTech initiatives, managing a 20-member cross-functional team.
+- Prioritized a 100+ item product backlog and defined feature roadmaps from user feedback and key metrics.
+
+### Full Stack Web Developer · [Genzam IT](https://amirfaysal.com/case-studies/genzam-it)
+*Aug 2024 — Jul 2025 · Full Time · Remote · Palma Campania, Italy*
+- Engineered scalable full-stack web applications and integrated 10+ third-party APIs.
+
+### Full Stack Web Developer · Studio Alterity
+*May 2024 — Aug 2024 · Full Time · Onsite · Khulna, Bangladesh*
+- Developed and optimized web applications, improving performance and maintainability.
+
+### Full Stack Web Developer · EU Support
+*Sep 2023 — Apr 2024 · Full Time · Remote · Poland*
+- Built enterprise applications and backend services with responsive remote client support.
+
+### Full Stack Web Developer · Renix Unani Laboratories Ltd.
+*Nov 2021 — Jul 2023 · Full Time · Remote · Dhaka, Bangladesh*
+- Delivered 5+ full-stack projects end to end, including API integration and database management.
+
+### Junior Web Developer · LSKIT
+*Jan 2021 — Aug 2021 · Full Time · Onsite · Khulna, Bangladesh*
+- Supported full-stack development, API integration and database management across client projects.
+
+## 🏆 Honors & awards
+
+- **Champion**, EWU Robofest 2024 Hackathon (presented by Prime Bank), organized by Programming Hero
+- **Champion**, NWU CSE Fest 2023 Project Showcase, organized by CSE, North Western University
+
+## 🎓 Education
+
+**BSc in Computer Science & Engineering** · *Jan 2020 — Dec 2024*
+Imperial College of Engineering (Rajshahi University Affiliated)
+
+🌐 **Languages:** Bangla (Native) · English (Professional Working Proficiency)
 
 ---
 
