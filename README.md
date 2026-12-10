@@ -10,6 +10,7 @@ I turn product ideas into scalable, user-focused digital products, from strategy
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amir-faysal0471/)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@amirfaysal_official)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/amirfaysalofficial/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amirfaysal0471@gmail.com)
 [![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@amirfaysaltiktok)
 
 </div>
@@ -22,7 +23,7 @@ I turn product ideas into scalable, user-focused digital products, from strategy
 - 🛠️ A product manager who still ships: I write production code across the full stack, so strategy and delivery stay in one head.
 - 🤖 Building LLM-powered and agentic product features, where the model is a means to a user outcome, not the feature itself.
 - 🏆 Two-time champion: EWU Robofest 2024 Hackathon and NWU CSE Fest 2023 Project Showcase.
-- 📫 Reach me through [amirfaysal.com](https://amirfaysal.com/hire-me) or [LinkedIn](https://www.linkedin.com/in/amir-faysal0471/).
+- 📫 Reach me at **[amirfaysal0471@gmail.com](mailto:amirfaysal0471@gmail.com)**, on [LinkedIn](https://www.linkedin.com/in/amir-faysal0471/) or through [amirfaysal.com](https://amirfaysal.com/hire-me).
 
 ## 📂 Featured case studies
 
