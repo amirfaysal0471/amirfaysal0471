@@ -66,17 +66,6 @@ I turn product ideas into scalable, user-focused digital products, from strategy
 
 Full history: [amirfaysal.com/about](https://amirfaysal.com/about)
 
-## 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=amirfaysal0471&show_icons=true&hide_border=true&count_private=true" alt="Amir's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amirfaysal0471&layout=compact&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=amirfaysal0471&hide_border=true" alt="GitHub streak" />
-</p>
-
 ---
 
 <div align="center">
