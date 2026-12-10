@@ -107,6 +107,11 @@ I turn product ideas into scalable, user-focused digital products, from strategy
 *Sep 2023 — Apr 2024 · Full Time · Remote · Poland*
 - Built enterprise applications and backend services with responsive remote client support.
 
+### Founder & CEO · [Thinkystorm](https://amirfaysal.com/case-studies/thinkystorm)
+*Jan 2023 — Jul 2023 · Own startup, run in parallel with my full-time role*
+- Founded and led my own startup alongside my full-time developer job, owning product, team and go-to-market.
+- Took the idea from zero to launch; the startup closed in July 2023, and the lessons now shape how I build products.
+
 ### Full Stack Web Developer · Renix Unani Laboratories Ltd.
 *Nov 2021 — Jul 2023 · Full Time · Remote · Dhaka, Bangladesh*
 - Delivered 5+ full-stack projects end to end, including API integration and database management.
